@@ -1,1 +1,1 @@
-- [Home](Setting-up-Remote-Debugging-Environment)
+- [Setting up](Setting-up-Remote-Debugging-Environment)
